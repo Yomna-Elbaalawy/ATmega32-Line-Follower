@@ -1,14 +1,12 @@
 # ATmega32 Line-Following Robot
 
-**Repository maintainer:** Yomna Elbaalawy
-
-Modular AVR-GCC firmware for a two-wheel line-following robot built around an ATmega32 microcontroller, an L298N dual H-bridge, and three digital infrared reflectance sensors.
+AVR-GCC firmware for a two-wheel line-following robot built around an ATmega32 microcontroller, an L298N dual H-bridge, and three digital infrared reflectance sensors.
 
 ## Behavior
 
 The controller samples left, center, and right sensors every 10 ms and adjusts the two motor speeds using a simple rule-based controller. It follows a dark line on a lighter surface, makes stronger corrections when the line is detected at an outer sensor, and searches in the last known direction if the line is temporarily lost.
 
-This implementation is a clean starter firmware for the stated hardware configuration. It does not claim to implement mapping, obstacle detection, or autonomous navigation beyond line following.
+The controller focuses on line following. It does not implement mapping, obstacle detection, or navigation beyond following the sensor-detected line.
 
 ## Hardware assumptions
 
